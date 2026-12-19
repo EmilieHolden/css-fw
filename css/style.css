@@ -444,6 +444,16 @@
       outline-style: none;
     }
   }
+  .focus-visible\:outline-offset-2 {
+    &:focus-visible {
+      outline-offset: 2px;
+    }
+  }
+  .focus-visible\:outline-dark-pink {
+    &:focus-visible {
+      outline-color: var(--color-dark-pink);
+    }
+  }
   .md\:flex {
     @media (width >= 48rem) {
       display: flex;
@@ -486,6 +496,10 @@
   }
 }
 @layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-dark-pink);
+    outline-offset: 2px;
+  }
   .btn-primary {
     display: inline-flex;
     padding: 10px 24px;
