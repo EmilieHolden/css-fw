@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Modak&family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/9cf112f2f4.js"
+      crossorigin="anonymous"
+    ></script>
+    <script type="module" src="/script.js"></script>
+    <title>Feed - Linkup</title>
+    <meta
+      name="description"
+      content="Explore the Linkup feed to discover posts from users around the world. Like, comment, and stay updated with the latest content."
+    />
+  </head>
+  <body class="bg-light-pink text-dark-pink relative flex h-dvh flex-col">
+    <header class="relative bg-white shadow-md">
+      <nav class="container mx-auto px-4 py-4">
+        <div class="flex items-center justify-between">
+          <h1 class="font-heading text-2xl font-bold">Linkup</h1>
+          <ul class="hidden items-center gap-6 md:flex">
+            <li><a href="/" class="hover:underline">Login</a></li>
+            <li><a href="/feed.html" class="hover:underline">Feed</a></li>
+            <li><a href="/profile.html" class="hover:underline">Profile</a></li>
+          </ul>
+          <button
+            id="menu-btn"
+            class="z-50 text-sm focus:outline-none md:hidden"
+          >
+            <i id="menu-icon" class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+      <ul
+        id="menu"
+        class="absolute top-full left-0 z-40 hidden w-full flex-col gap-2 bg-white p-4 shadow-md md:hidden"
+      >
+        <li>
+          <a href="/" class="block hover:underline">Login</a>
+        </li>
+        <li>
+          <a href="/feed.html" class="block hover:underline">Feed</a>
+        </li>
+        <li>
+          <a href="/profile.html" class="block hover:underline">Profile</a>
+        </li>
+      </ul>
+    </header>
+    <main
+      class="mx-auto w-full max-w-lg flex-grow p-3 font-sans font-extralight md:p-8"
+    >
+      <div class="mb-4 flex items-center justify-between">
+        <h2 class="text-xl font-bold">Feed</h2>
+        <button popovertarget="add-post-dialog" class="btn-primary">
+          Add post
+        </button>
+      </div>
+      <div class="flex gap-1">
+        <div class="flex w-full flex-col">
+          <label for="search">Search</label>
+          <input
+            id="search"
+            type="search"
+            placeholder="Search through posts"
+            class="input"
+          />
+        </div>
+        <div class="flex flex-col">
+          <label for="filter-select">Filter</label>
+
+          <select name="filter" id="filter-select" class="h-full">
+            <option value="new">Newest to oldest</option>
+            <option value="old">Oldest to newest</option>
+            <option value="popular">Most popular</option>
+          </select>
+        </div>
+      </div>
+      <section class="my-6 flex flex-col gap-4">
+        <div class="rounded-lg bg-white p-4 shadow-md">
+          <div>
+            <img
+              src="images/rsz_maximilian-bungart-ax6lwr6zx4e-unsplash_1.jpg"
+              alt="Post image"
+              class="w-full"
+            />
+          </div>
+          <div class="mt-2">
+            <p class="text-xs">04.04.26</p>
+            <p class="text-md font-bold">Sara</p>
+            <p class="text-sm">
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iusto?
+            </p>
+          </div>
+        </div>
+        <div class="rounded-lg bg-white p-4 shadow-md">
+          <div>
+            <img
+              src="images/rsz_patrick-shaun-4meqstrola4-unsplash_1.jpg"
+              alt="Post image"
+              class="w-full"
+            />
+          </div>
+          <div class="mt-2">
+            <p class="text-xs">03.12.26</p>
+            <p class="text-md font-bold">Lisa</p>
+            <p class="text-sm">
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iusto?
+            </p>
+          </div>
+        </div>
+        <div class="rounded-lg bg-white p-4 shadow-md">
+          <div>
+            <img
+              src="images/rsz_michal-binkiewicz-bwqb8kpxl7w-unsplash.jpg"
+              alt="Post image"
+              class="w-full"
+            />
+          </div>
+          <div class="mt-2">
+            <p class="text-xs">03.09.26</p>
+            <p class="text-md font-bold">Christian</p>
+            <p class="text-sm">
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iusto?
+            </p>
+          </div>
+        </div>
+      </section>
+      <dialog
+        class="absolute top-1/2 left-1/2 w-sm -translate-x-1/2 -translate-y-1/2 rounded p-4 backdrop:bg-black/50 md:w-md"
+        id="add-post-dialog"
+        popover
+      >
+        <div class="flex justify-between">
+          <p class="font-bold">Add post</p>
+          <button popovertarget="add-post-dialog" popovertargetaction="hide">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <form class="space-y-2.5 text-xs" action="/profile.html">
+          <div class="flex flex-col">
+            <label for="title">Title</label>
+            <input type="text" id="title" name="title" required class="input" />
+          </div>
+          <div class="flex flex-col">
+            <label for="content">Content</label>
+            <textarea
+              id="content"
+              name="content"
+              required
+              class="input"
+            ></textarea>
+          </div>
+          <div class="flex flex-col">
+            <label for="imgUrl">Photo URL</label>
+            <input type="url" id="imgUrl" name="imgUrl" class="input" />
+          </div>
+          <div>
+            <button type="submit" class="btn-primary">Create post</button>
+            <button
+              popovertarget="add-post-dialog"
+              popovertargetaction="hide"
+              type="button"
+              class="btn-secondary"
+            >
+              Cancel
+            </button>
+          </div>
+        </form>
+      </dialog>
+    </main>
+    <footer class="bg-dark-pink p-2 py-5 text-xs">
+      <p class="font-extralight text-white">@ Emilie Holden</p>
+    </footer>
+  </body>
+</html>

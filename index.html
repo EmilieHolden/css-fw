@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Modak&family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/9cf112f2f4.js"
+      crossorigin="anonymous"
+    ></script>
+    <script type="module" src="/script.js"></script>
+    <title>Register / Login - Linkup</title>
+    <meta
+      name="description"
+      content="Join Linkup to connect, share posts, and discover content from others. Create an account or log in to get started."
+    />
+  </head>
+  <body class="bg-light-pink text-dark-pink flex min-h-dvh flex-col">
+    <header class="relative bg-white shadow-md">
+      <nav class="container mx-auto px-4 py-4">
+        <div class="flex items-center justify-between">
+          <h1 class="font-heading text-2xl font-bold">Linkup</h1>
+
+          <ul class="hidden items-center gap-6 md:flex">
+            <li><a href="/" class="hover:underline">Login</a></li>
+            <li><a href="/feed.html" class="hover:underline">Feed</a></li>
+            <li><a href="/profile.html" class="hover:underline">Profile</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main class="mx-auto w-full max-w-lg flex-grow p-3 md:p-8">
+      <section class="rounded-lg bg-white p-4 shadow-md">
+        <div class="bg-light-pink mb-6 flex rounded-md p-1">
+          <button
+            id="show-login"
+            type="button"
+            class="flex-1 rounded px-4 py-2 text-sm font-medium"
+          >
+            Login
+          </button>
+          <button
+            id="show-register"
+            type="button"
+            class="flex-1 rounded px-4 py-2 text-sm font-medium"
+          >
+            Register
+          </button>
+        </div>
+
+        <div id="register-form-wrapper">
+          <h2 class="mb-3 text-xl font-bold">Register account</h2>
+          <form class="space-y-2.5 text-sm" action="/profile.html">
+            <div class="flex flex-col">
+              <label for="register-username">Username</label>
+              <input
+                type="text"
+                id="register-username"
+                name="username"
+                required
+                class="input"
+              />
+            </div>
+
+            <div class="flex flex-col">
+              <label for="register-email">Email</label>
+              <input
+                type="email"
+                id="register-email"
+                name="email"
+                required
+                class="input"
+              />
+            </div>
+
+            <div class="flex flex-col">
+              <label for="register-password">Password</label>
+              <input
+                type="password"
+                id="register-password"
+                name="password"
+                minlength="8"
+                required
+                class="input"
+              />
+            </div>
+
+            <div class="flex flex-col">
+              <label for="register-avatarImgUrl">Avatar Photo URL</label>
+              <input
+                type="url"
+                id="register-avatarImgUrl"
+                name="avatarImgUrl"
+                class="input"
+              />
+            </div>
+
+            <button type="submit" class="btn-primary">Create account</button>
+          </form>
+        </div>
+
+        <div id="login-form-wrapper" class="hidden">
+          <h2 class="mb-3 text-xl font-bold">Login</h2>
+          <form class="space-y-2.5 text-sm" action="/profile.html">
+            <div class="flex flex-col">
+              <label for="login-email">Email</label>
+              <input
+                type="email"
+                id="login-email"
+                name="email"
+                required
+                class="input"
+              />
+            </div>
+
+            <div class="flex flex-col">
+              <label for="login-password">Password</label>
+              <input
+                type="password"
+                id="login-password"
+                name="password"
+                minlength="8"
+                required
+                class="input"
+              />
+            </div>
+
+            <button type="submit" class="btn-primary">Login</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-dark-pink p-2 py-5 text-xs">
+      <p class="font-extralight text-white">@ Emilie Holden</p>
+    </footer>
+  </body>
+</html>
