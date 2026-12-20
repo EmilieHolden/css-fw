@@ -39,7 +39,7 @@ function showLogin() {
   showRegisterBtn.classList.remove("bg-white");
 }
 
-if ((showRegisterBtn, showLoginBtn, registerForm, loginForm)) {
+if (showRegisterBtn && showLoginBtn && registerForm && loginForm) {
   showRegisterBtn.addEventListener("click", showRegister);
   showLoginBtn.addEventListener("click", showLogin);
 
