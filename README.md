@@ -1,41 +1,77 @@
-# css-fw
+# Linkup
 
-# Social Media App
+![Screenshot of the Linkup feed](images/screenshot-feed.png)
 
-## About
+A responsive social media interface built with Tailwind CSS.
 
-This project is a simple social media UI built for a CSS frameworks assignment.  
-The focus was on layout, responsiveness, and using Tailwind via npm.
+**Live site:** [Linkup on Netlify](https://linkup-emilie.netlify.app/)
 
-## Tech
+## Description
+
+Linkup is a social media front end made for a CSS frameworks assignment. The focus is on layout, responsiveness and using Tailwind CSS.
+
+- **Login / Register** (`index.html`): forms with HTML validation
+- **Feed** (`feed.html`): responsive post grid, search and filter fields, and a form for adding posts
+- **Profile** (`profile.html`): user information, posts, followers and following
+
+The content is static. There is no real authentication, and the search, filter and post form are for design only.
+
+## Built With
 
 - HTML
 - Tailwind CSS
-- npm
+- JavaScript
 
-## Setup
+## Getting Started
 
-Install dependencies:
+### Installing
+
+1. Clone the repo:
+
+```bash
+git clone https://github.com/EmilieHolden/css-fw.git
+```
+
+2. Go to the project folder:
+
+```bash
+cd css-fw
+```
+
+3. Install the dependencies:
+
+```bash
 npm install
+```
 
-Run development:
+### Running
+
+1. Start Tailwind, which rebuilds the CSS when you make changes:
+
+```bash
 npm run dev
+```
 
-Build for production:
+2. Open `index.html` with the Live Server extension in VS Code.
+
+To build the CSS for production:
+
+```bash
 npm run build
+```
 
-## Pages
+## Contributing
 
-- /index.html – Login / Register form with HTML validation
-- /feed.html – Feed with posts, search, and form
-- /profile.html – Profile with user info and posts
+This is a school project, so I'm not looking for contributions. If you have suggestions or find a bug, feel free to open an issue or a pull request.
 
-## Notes
-
-- No real authentication
-- Static content only
-- Minimal JavaScript
-
-## Author
+## Contact
 
 Emilie Holden
+
+[My GitHub page](https://github.com/EmilieHolden)
+
+[My LinkedIn page](https://www.linkedin.com/in/emilie-holden-4b0916312/)
+
+## Acknowledgments
+
+- Images from [Unsplash](https://unsplash.com)
